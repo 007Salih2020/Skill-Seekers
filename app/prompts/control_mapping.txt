@@ -1,0 +1,24 @@
+Evaluate the following security control against the retrieved evidence.
+
+Control ID: {control_id}
+Framework: {framework}
+Title: {title}
+Description: {description}
+
+Expected Evidence:
+{expected_evidence}
+
+Remediation Guidance:
+{remediation_guidance}
+
+Retrieved Evidence:
+{evidence}
+
+Return a JSON object with this shape:
+{{
+  "status": "covered|partial|missing",
+  "confidence_score": 0.0,
+  "matched_snippets": ["snippet 1", "snippet 2"],
+  "rationale": "short explanation",
+  "remediation": ["action 1", "action 2"]
+}}

@@ -1,0 +1,47 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  PYTHON_VERSION: "3.11"
+
+stages:
+  - stage: Validate
+    displayName: Validate and Scan
+    jobs:
+      - job: quality
+        displayName: Run Quality Gates
+        steps:
+          - task: UsePythonVersion@0
+            inputs:
+              versionSpec: $(PYTHON_VERSION)
+
+          - script: |
+              python -m pip install --upgrade pip
+              pip install -r requirements.txt
+            displayName: Install dependencies
+
+          - script: ruff check .
+            displayName: Lint source
+
+          - script: pytest
+            displayName: Execute tests
+
+          - script: |
+              echo "Running dependency and IaC review"
+              python scripts/build_vector_store.py
+            displayName: Demo pipeline build step
+
+  - stage: Release
+    displayName: Release
+    dependsOn: Validate
+    condition: succeeded()
+    jobs:
+      - job: package
+        steps:
+          - script: echo "Security-approved release package created."
+            displayName: Package application

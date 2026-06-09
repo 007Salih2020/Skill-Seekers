@@ -1,0 +1,10 @@
+Write a concise executive summary for a CISO audience.
+
+- Overall score: {overall_score}
+- Total controls: {total_controls}
+- Covered: {covered}
+- Partial: {partial}
+- Missing: {missing}
+
+Priority findings:
+{top_findings}

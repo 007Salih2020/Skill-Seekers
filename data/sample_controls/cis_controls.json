@@ -1,0 +1,113 @@
+{
+  "framework": "CIS Controls",
+  "controls": [
+    {
+      "control_id": "CIS-4.1",
+      "framework": "CIS Controls",
+      "title": "Establish and Maintain a Secure Configuration Process",
+      "description": "A secure configuration process should be established and maintained for enterprise assets and software through documented baselines and controlled changes.",
+      "expected_evidence": [
+        "Terraform or IaC baselines",
+        "Version-controlled configuration artifacts",
+        "Change control or deployment reviews"
+      ],
+      "severity": "Medium",
+      "remediation_guidance": [
+        "Define secure baseline standards for cloud and application components.",
+        "Track changes through pull requests and deployment workflows.",
+        "Avoid unmanaged console-only configuration drift."
+      ],
+      "tags": ["configuration", "baseline"]
+    },
+    {
+      "control_id": "CIS-6.3",
+      "framework": "CIS Controls",
+      "title": "Require MFA for Externally Exposed Applications",
+      "description": "Externally accessible services should use strong authentication and privileged access protections.",
+      "expected_evidence": [
+        "Access control policy",
+        "Identity architecture notes",
+        "Authentication configuration references"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Document MFA requirements for administrator and external user access.",
+        "Use platform-native identity protections and managed identities.",
+        "Validate the enforcement path during onboarding and review cycles."
+      ],
+      "tags": ["authentication", "identity"]
+    },
+    {
+      "control_id": "CIS-8.2",
+      "framework": "CIS Controls",
+      "title": "Collect Audit Logs",
+      "description": "Audit logs should be collected across enterprise assets to provide sufficient detail for detection, investigation, and accountability.",
+      "expected_evidence": [
+        "Application or infrastructure audit logs",
+        "Centralized log collection",
+        "Retention or forwarding settings"
+      ],
+      "severity": "Critical",
+      "remediation_guidance": [
+        "Collect audit logs for authentication, configuration, and privileged activity.",
+        "Store logs centrally and restrict access to them.",
+        "Define retention aligned to legal and security requirements."
+      ],
+      "tags": ["audit-log", "logging"]
+    },
+    {
+      "control_id": "CIS-8.5",
+      "framework": "CIS Controls",
+      "title": "Centralize Audit Logs",
+      "description": "Audit logs should be centralized to support analysis, retention, and tamper-resistant review processes.",
+      "expected_evidence": [
+        "Log Analytics or SIEM integration",
+        "Architecture documentation for telemetry routing",
+        "Operational review ownership"
+      ],
+      "severity": "Critical",
+      "remediation_guidance": [
+        "Forward logs to a central platform such as Log Analytics or SIEM.",
+        "Protect access and integrity of centralized logging stores.",
+        "Assign monitoring review ownership."
+      ],
+      "tags": ["siem", "telemetry"]
+    },
+    {
+      "control_id": "CIS-16.4",
+      "framework": "CIS Controls",
+      "title": "Train Developers in Secure Coding",
+      "description": "Developers should be trained and supported in secure coding and software security practices relevant to the technologies they use.",
+      "expected_evidence": [
+        "Secure coding guidance",
+        "Reference to code review expectations",
+        "Training or engineering standards"
+      ],
+      "severity": "Low",
+      "remediation_guidance": [
+        "Publish secure coding guidance in the engineering handbook.",
+        "Tie pull request review criteria to secure coding expectations.",
+        "Track completion of role-based developer training."
+      ],
+      "tags": ["training", "secure-coding"]
+    },
+    {
+      "control_id": "CIS-17.1",
+      "framework": "CIS Controls",
+      "title": "Designate Personnel to Manage Incident Handling",
+      "description": "Specific personnel should be assigned and prepared to handle cybersecurity incidents and escalations.",
+      "expected_evidence": [
+        "Incident response runbook",
+        "On-call or escalation ownership",
+        "Documented event review responsibilities"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Assign incident commanders and escalation roles.",
+        "Document alert triage and response workflows.",
+        "Review incident handling readiness on a regular cadence."
+      ],
+      "tags": ["incident-response", "ownership"]
+    }
+  ]
+}

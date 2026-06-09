@@ -1,0 +1,113 @@
+{
+  "framework": "NIST CSF",
+  "controls": [
+    {
+      "control_id": "NIST-CSF-GV.PO-01",
+      "framework": "NIST CSF",
+      "title": "Cybersecurity policy is established and communicated",
+      "description": "Organizational cybersecurity policy should be approved, communicated, and maintained to govern operational and emerging technology risks.",
+      "expected_evidence": [
+        "Published policy documents",
+        "Documented review and approval records",
+        "Evidence of policy communication to stakeholders"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Publish approved governance and AI usage policies.",
+        "Track review dates and control ownership.",
+        "Link policies to supporting engineering standards."
+      ],
+      "tags": ["governance", "policy"]
+    },
+    {
+      "control_id": "NIST-CSF-GV.RM-01",
+      "framework": "NIST CSF",
+      "title": "Risk management objectives are established",
+      "description": "Risk management objectives should account for technology, compliance, and operational exposures across the environment.",
+      "expected_evidence": [
+        "Risk criteria in architecture or governance documents",
+        "Prioritized remediation actions",
+        "Control severity classification"
+      ],
+      "severity": "Medium",
+      "remediation_guidance": [
+        "Document risk appetite and escalation criteria.",
+        "Prioritize remediation by severity and business impact.",
+        "Use repeatable scoring logic for control gaps."
+      ],
+      "tags": ["risk", "governance"]
+    },
+    {
+      "control_id": "NIST-CSF-PR.AA-01",
+      "framework": "NIST CSF",
+      "title": "Identities and credentials are managed",
+      "description": "Human and non-human identities should be uniquely assigned, authenticated, and governed through provisioning and review controls.",
+      "expected_evidence": [
+        "Access control policy",
+        "Role-based access statements",
+        "Secret management or identity-related configuration"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Define joiner-mover-leaver and service identity controls.",
+        "Use managed identities or vault-backed secret storage.",
+        "Review privileged access at defined intervals."
+      ],
+      "tags": ["identity", "access"]
+    },
+    {
+      "control_id": "NIST-CSF-DE.AE-03",
+      "framework": "NIST CSF",
+      "title": "Event data are aggregated and correlated",
+      "description": "Relevant event data should be aggregated, correlated, and analyzed to enable detection and operational response.",
+      "expected_evidence": [
+        "Centralized logging architecture",
+        "Monitoring and alerting documentation",
+        "Telemetry retention or correlation evidence"
+      ],
+      "severity": "Critical",
+      "remediation_guidance": [
+        "Aggregate logs in a central analytics platform.",
+        "Correlate application, infrastructure, and pipeline telemetry.",
+        "Establish operational review and escalation procedures."
+      ],
+      "tags": ["detection", "logging", "telemetry"]
+    },
+    {
+      "control_id": "NIST-CSF-PR.PS-05",
+      "framework": "NIST CSF",
+      "title": "Secure development practices are integrated",
+      "description": "Secure development and release practices should be integrated into the software lifecycle and automation toolchain.",
+      "expected_evidence": [
+        "Secure CI/CD pipeline steps",
+        "Code scanning or dependency scanning jobs",
+        "Documented release controls"
+      ],
+      "severity": "Medium",
+      "remediation_guidance": [
+        "Embed SAST, dependency scanning, and test gates into CI/CD.",
+        "Require deployment approvals for protected environments.",
+        "Record evidence of successful security checks for releases."
+      ],
+      "tags": ["devsecops", "pipeline", "sdlc"]
+    },
+    {
+      "control_id": "NIST-CSF-RS.AN-01",
+      "framework": "NIST CSF",
+      "title": "Incidents are investigated and prioritized",
+      "description": "Potential cybersecurity incidents should be analyzed to determine scope, impact, and response priorities.",
+      "expected_evidence": [
+        "Incident review runbook",
+        "Monitoring-to-response workflow",
+        "Assigned responsibility for investigation"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Define incident triage and investigation steps.",
+        "Connect alerting outputs to case management or tickets.",
+        "Assign operational ownership for event review."
+      ],
+      "tags": ["incident-response", "operations"]
+    }
+  ]
+}

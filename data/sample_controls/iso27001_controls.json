@@ -1,0 +1,113 @@
+{
+  "framework": "ISO 27001",
+  "controls": [
+    {
+      "control_id": "ISO-27001-A.5.1",
+      "framework": "ISO 27001",
+      "title": "Policies for information security and AI governance",
+      "description": "Information security and AI usage policies should be defined, approved by management, communicated, and reviewed at planned intervals.",
+      "expected_evidence": [
+        "Approved security or AI governance policy",
+        "Named policy owner and review cadence",
+        "Evidence of publication to engineering teams"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Publish a formally approved AI governance policy with accountable owners.",
+        "Document annual or risk-triggered review cycles.",
+        "Link the policy to engineering implementation standards and exception handling."
+      ],
+      "tags": ["policy", "governance", "ai"]
+    },
+    {
+      "control_id": "ISO-27001-A.5.23",
+      "framework": "ISO 27001",
+      "title": "Security for use of cloud services",
+      "description": "Processes should define how cloud services are selected, used, monitored, and governed to protect information assets.",
+      "expected_evidence": [
+        "Cloud security architecture documentation",
+        "Baseline cloud configuration standards",
+        "Monitoring and shared responsibility statements"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Document approved cloud service patterns and guardrails.",
+        "Establish owner responsibilities for monitoring and security review.",
+        "Tie cloud deployment standards to audit evidence collection."
+      ],
+      "tags": ["cloud", "architecture", "governance"]
+    },
+    {
+      "control_id": "ISO-27001-A.8.9",
+      "framework": "ISO 27001",
+      "title": "Configuration management",
+      "description": "Configuration of hardware, software, services, and networks should be established, documented, implemented, monitored, and reviewed.",
+      "expected_evidence": [
+        "Infrastructure-as-code definitions",
+        "Version-controlled configuration baselines",
+        "Deployment pipeline enforcement"
+      ],
+      "severity": "Medium",
+      "remediation_guidance": [
+        "Move manual settings into version-controlled infrastructure definitions.",
+        "Add change review and approval checks to deployment workflows.",
+        "Document baseline configuration ownership."
+      ],
+      "tags": ["iac", "configuration", "devsecops"]
+    },
+    {
+      "control_id": "ISO-27001-A.12.4",
+      "framework": "ISO 27001",
+      "title": "Logging and monitoring",
+      "description": "Event logs recording user activities, exceptions, faults, and security-relevant events should be produced, protected, retained, and reviewed. This demo keeps the legacy A.12.4 language used by many audit teams.",
+      "expected_evidence": [
+        "Structured application logs",
+        "Centralized log routing or diagnostic settings",
+        "Retention, alerting, and monitoring documentation"
+      ],
+      "severity": "Critical",
+      "remediation_guidance": [
+        "Implement structured logging with request identifiers and security event fields.",
+        "Route logs to a centralized monitoring platform with retention and alerting.",
+        "Document who reviews logs and how escalations are handled."
+      ],
+      "tags": ["logging", "monitoring", "audit"]
+    },
+    {
+      "control_id": "ISO-27001-A.8.16",
+      "framework": "ISO 27001",
+      "title": "Monitoring activities",
+      "description": "Networks, systems, and applications should be monitored for anomalous behavior and events should be reviewed to identify information security incidents.",
+      "expected_evidence": [
+        "Alerting or monitoring runbooks",
+        "SIEM or log analytics integration",
+        "Security event review responsibilities"
+      ],
+      "severity": "High",
+      "remediation_guidance": [
+        "Define alert thresholds and on-call review workflows.",
+        "Connect telemetry to SIEM or log analytics workspaces.",
+        "Record ownership for monitoring and escalation."
+      ],
+      "tags": ["monitoring", "siem", "operations"]
+    },
+    {
+      "control_id": "ISO-27001-A.8.28",
+      "framework": "ISO 27001",
+      "title": "Secure coding",
+      "description": "Secure coding principles should be applied to software development through standards, review, and pipeline controls.",
+      "expected_evidence": [
+        "Secure coding standards",
+        "Static analysis or dependency scanning in CI/CD",
+        "Evidence of peer review or code quality gates"
+      ],
+      "severity": "Medium",
+      "remediation_guidance": [
+        "Publish secure coding standards tied to the SDLC.",
+        "Enforce static analysis and dependency scanning in CI pipelines.",
+        "Require pull request approval for security-sensitive changes."
+      ],
+      "tags": ["secure-development", "pipeline", "code-review"]
+    }
+  ]
+}

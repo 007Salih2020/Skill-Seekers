@@ -1,0 +1,7 @@
+Prioritize remediation based on current control gaps.
+
+- Missing controls: {missing}
+- Partial controls: {partial}
+
+Recommended priorities:
+{top_missing}
